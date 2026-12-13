@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sqlite-distinct-collation-receipt"
+version = "0.1.0a1"
+description = "FR: Comparer la cardinalité binaire et NOCASE de valeurs SQLite | EN: Compare binary and NOCASE cardinality in SQLite | ES: Comparar cardinalidad binaria y NOCASE en SQLite"
+requires-python = ">=3.11"
+license = "MIT"
+
+[project.scripts]
+sqlite-distinct-collation-receipt = "sqlite_distinct_collation_receipt.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["sqlite_distinct_collation_receipt*"]
